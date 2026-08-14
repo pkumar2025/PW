@@ -1,0 +1,5 @@
+{
+  "terminal.integrated.suggest.enabled": true,
+  "terminal.integrated.suggest.sticky": true,
+  "terminal.integrated.shellIntegration.enabled": true
+}
